@@ -59,7 +59,8 @@
   "overrides": {
     "postcss": "$postcss",
     "zod": "$zod",
-    "minimatch@9.0.3": "9.0.9",
-    "glob@10.3.10": "10.5.0"
+    "rimraf@3": "5.0.10",
+    "glob": "14.0.9",
+    "minimatch@>=7": "11.0.19"
   }
 }
